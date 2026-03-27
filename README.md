@@ -4,6 +4,12 @@
 
 A schematic save/preview/paste plugin for Paper 1.21+
 
+![Preview Demo](preview-demo.gif)
+
+![Paste Demo](paste-demo.gif)
+
+![Screenshot](screenshot.png)
+
 ---
 
 ## 한국어
